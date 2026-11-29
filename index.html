@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>tone check</title>
+  <meta name="description" content="Paste a message and see the gap between how you meant it and how it might land.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>tone check</h1>
+      <p>see the gap between how you meant it and how it reads</p>
+    </header>
+
+    <div class="input-area">
+      <textarea id="input" placeholder="Paste a draft email, Slack message, or text..."></textarea>
+      <span class="char-count" id="char-count"></span>
+    </div>
+
+    <div class="examples" id="examples"></div>
+
+    <div class="meter hidden" id="meter">
+      <div class="meter-dot" id="meter-dot"></div>
+      <span class="meter-label" id="meter-label"></span>
+      <span class="meter-count" id="meter-count"></span>
+    </div>
+
+    <div class="findings" id="results">
+      <div class="empty-state">Paste a message to check its tone</div>
+    </div>
+
+    <footer>
+      <a href="https://github.com/Noontech-ops/gh-repo-create-Noontech-ops-tone-check---public">tone-check</a> — intent vs. reception
+    </footer>
+  </div>
+
+  <script src="patterns.js"></script>
+  <script src="analyzer.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
