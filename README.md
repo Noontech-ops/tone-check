@@ -15,6 +15,10 @@ A browser tool that flags when your draft messages might land differently than y
 
 Detects passive-aggressive markers ("per my last email"), condescending language ("obviously," "it's pretty simple"), hedge-then-attack patterns ("no offense, but"), minimizers ("just a thought"), and structural signals like missing greetings or terse replies.
 
+## Analysis pipeline
+
+Six detection categories run in parallel, each producing scored findings. When patterns overlap (a phrase matching both condescending and passive-aggressive), deduplication keeps the highest-severity match using character-level exclusion zones. The overall tone temperature is a weighted blend of max severity and average density — a single "per my last email" heats the meter more than ten mild hedges.
+
 ## Run locally
 
 ```bash
