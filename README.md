@@ -30,7 +30,7 @@ No dependencies. No build step. No API calls. Everything runs in your browser.
 
 ## Status
 
-✅ v1 — working. See [docs/later.md](docs/later.md) for future ideas.
+✅ v1 — working.
 
 ## License
 
